@@ -1,0 +1,12 @@
+.env
+__pycache__/
+pymosh/__pycache__/
+temp_*
+input_*
+glitched_*
+test_out_*
+datamosh_*
+*.mp4
+*.wav
+*.avi
+*.log
