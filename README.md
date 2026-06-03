@@ -83,6 +83,7 @@ python circle_glitcher.py -i input_video.mp4 -o glitched_output.mp4 --intervals 
 
 ---
 
-## 📄 Лицензия & Копирайт
-© 2026 Reparsing. Проект распространяется под лицензией MIT.
+Проект распространяется под лицензией MIT.
+## Прошу учесть
+Данный проект был сделан с использованием `Gemini`.
 
